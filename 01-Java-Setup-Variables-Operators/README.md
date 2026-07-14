@@ -249,10 +249,10 @@ System.out.println(x);   // 7
 01-Java-Setup-Variables-Operators/
 ├── Hello.java
 ├── Variables.java
-├── ArithmeticOperators.java
-├── AssignmentOperator.java
-├── ComparisonOperators.java
-├── LogicalOperator.java
+├── Arithmetic_Operators.java
+├── Assignment_Operator.java
+├── Comparison_Operators.java
+├── Logical_Operator.java
 ├── Increment.java
 ├── Calculate.java
 └── README.md
